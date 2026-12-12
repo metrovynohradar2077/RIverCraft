@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "rivercraft:basalt_sturgeon"
+  },
+  "result": "rivercraft:cooked_fillet",
+  "experience": 0.35,
+  "cookingtime": 600
+}

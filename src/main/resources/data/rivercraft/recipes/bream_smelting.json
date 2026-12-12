@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "rivercraft:bream"
+  },
+  "result": "rivercraft:cooked_fillet",
+  "experience": 0.35,
+  "cookingtime": 200
+}

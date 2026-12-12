@@ -1,0 +1,29 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rivercraft:basalt_sturgeon"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_ingredient"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "rivercraft:basalt_sturgeon_smelting",
+      "rivercraft:basalt_sturgeon_smoking",
+      "rivercraft:basalt_sturgeon_campfire_cooking"
+    ]
+  }
+}

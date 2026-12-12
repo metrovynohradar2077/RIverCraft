@@ -1,0 +1,43 @@
+{
+  "astral_tide": {
+    "sounds": [
+      {
+        "name": "rivercraft:astral_tide",
+        "stream": true
+      }
+    ]
+  },
+  "gate_waking": {
+    "sounds": [
+      "rivercraft:gate_waking"
+    ]
+  },
+  "sail_rustle": {
+    "sounds": [
+      "rivercraft:sail_rustle"
+    ]
+  },
+  "hull_creak": {
+    "sounds": [
+      "rivercraft:hull_creak"
+    ]
+  },
+  "campaign_cannon": {
+    "sounds": [
+      "rivercraft:hull_creak"
+    ]
+  },
+  "campaign_bell": {
+    "sounds": [
+      "rivercraft:gate_waking"
+    ]
+  },
+  "campaign_whisper": {
+    "sounds": [
+      {
+        "name": "rivercraft:astral_tide",
+        "stream": true
+      }
+    ]
+  }
+}

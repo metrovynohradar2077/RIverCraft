@@ -1,0 +1,1 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"rivercraft:astral_log"}],"conditions":[{"condition":"minecraft:location_check","predicate":{"dimension":"rivercraft:forgotten_ocean"}},{"condition":"minecraft:survives_explosion"}]}]}

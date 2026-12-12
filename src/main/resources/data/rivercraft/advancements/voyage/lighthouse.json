@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:filled_map"
+    },
+    "title": {
+      "translate": "rivercraft.voyage.lighthouse"
+    },
+    "description": {
+      "translate": "rivercraft.voyage.lighthouse_desc"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "visit": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "dimension": "rivercraft:forgotten_ocean",
+            "structure": "rivercraft:watch_lighthouse"
+          }
+        }
+      }
+    }
+  },
+  "parent": "rivercraft:voyage/port",
+  "rewards": {
+    "loot": [
+      "rivercraft:voyage/nereida_wreck"
+    ],
+    "function": "rivercraft:voyage/lighthouse"
+  }
+}

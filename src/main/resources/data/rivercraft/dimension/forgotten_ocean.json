@@ -1,0 +1,60 @@
+{
+  "type": "rivercraft:forgotten_ocean",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "rivercraft:forgotten_ocean",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "rivercraft:forgotten_lighthouse",
+          "parameters": {
+            "temperature": -0.52,
+            "humidity": 0,
+            "continentalness": 0,
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "rivercraft:crystal_archipelago",
+          "parameters": {
+            "temperature": -0.15,
+            "humidity": 0,
+            "continentalness": 0,
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "rivercraft:sunken_kingdom",
+          "parameters": {
+            "temperature": 0.15,
+            "humidity": 0,
+            "continentalness": 0,
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "rivercraft:great_abyss",
+          "parameters": {
+            "temperature": 0.52,
+            "humidity": 0,
+            "continentalness": 0,
+            "erosion": 0,
+            "weirdness": 0,
+            "depth": 0,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  }
+}

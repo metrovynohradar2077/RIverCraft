@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "rivercraft:astral_planks"
+    }
+  },
+  "result": {
+    "item": "rivercraft:astral_slab",
+    "count": 6
+  },
+  "show_notification": true
+}

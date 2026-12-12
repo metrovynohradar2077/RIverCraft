@@ -1,0 +1,1 @@
+{"parent":"minecraft:recipes/root","criteria":{"has_material":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":["rivercraft:ocean_crystal"]}]}}},"rewards":{"recipes":["rivercraft:ship_charm"]}}

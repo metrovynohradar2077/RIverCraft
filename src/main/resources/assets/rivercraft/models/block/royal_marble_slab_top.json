@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "side": "rivercraft:block/royal_marble",
+    "top": "rivercraft:block/royal_marble",
+    "bottom": "rivercraft:block/royal_marble"
+  }
+}

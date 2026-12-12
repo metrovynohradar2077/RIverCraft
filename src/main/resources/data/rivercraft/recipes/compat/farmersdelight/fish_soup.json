@@ -1,0 +1,39 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "recipe": {
+        "type": "farmersdelight:cooking",
+        "ingredients": [
+          {
+            "tag": "forge:raw_fishes"
+          },
+          {
+            "item": "minecraft:potato"
+          },
+          {
+            "item": "farmersdelight:onion"
+          },
+          {
+            "item": "minecraft:carrot"
+          }
+        ],
+        "result": {
+          "item": "rivercraft:fish_soup"
+        },
+        "container": {
+          "item": "minecraft:bowl"
+        },
+        "experience": 0.7,
+        "cookingtime": 200,
+        "recipe_book_tab": "meals"
+      }
+    }
+  ]
+}

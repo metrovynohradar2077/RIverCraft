@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "rivercraft:item/rod_float"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "cast": 1
+      },
+      "model": "rivercraft:item/rod_float_cast"
+    },
+    {
+      "predicate": {
+        "cast": 1,
+        "rivercraft:load": 0.5
+      },
+      "model": "rivercraft:item/rod_float_load"
+    },
+    {
+      "predicate": {
+        "cast": 1,
+        "rivercraft:load": 1
+      },
+      "model": "rivercraft:item/rod_float_heavy"
+    }
+  ]
+}

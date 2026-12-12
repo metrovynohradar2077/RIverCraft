@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "translate": "rivercraft.voyage.port"
+    },
+    "description": {
+      "translate": "rivercraft.voyage.port_desc"
+    },
+    "frame": "task",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "visit": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "player": {
+          "location": {
+            "dimension": "rivercraft:forgotten_ocean"
+          }
+        },
+        "villager": {
+          "nbt": "{Tags:[\"rc72_harbormaster\"]}"
+        }
+      }
+    }
+  },
+  "parent": "rivercraft:voyage/ocean",
+  "rewards": {
+    "loot": [
+      "rivercraft:voyage/watch_lighthouse"
+    ],
+    "function": "rivercraft:voyage/port"
+  }
+}

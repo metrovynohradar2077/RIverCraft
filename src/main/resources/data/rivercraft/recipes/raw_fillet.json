@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "food",
+  "ingredients": [
+    {
+      "tag": "rivercraft:whole_fish"
+    }
+  ],
+  "result": {
+    "item": "rivercraft:raw_fillet",
+    "count": 2
+  }
+}

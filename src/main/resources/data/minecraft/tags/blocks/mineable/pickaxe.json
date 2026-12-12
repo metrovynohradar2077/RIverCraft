@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "rivercraft:tideworn_slate",
+    "rivercraft:astral_quartz",
+    "rivercraft:royal_marble",
+    "rivercraft:abyssal_glass",
+    "rivercraft:abyssal_ore",
+    "rivercraft:ocean_crystal_ore",
+    "rivercraft:oceanite_ore"
+  ]
+}

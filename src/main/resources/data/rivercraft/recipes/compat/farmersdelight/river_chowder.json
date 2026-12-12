@@ -1,0 +1,36 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "farmersdelight"
+        }
+      ],
+      "recipe": {
+        "type": "farmersdelight:cooking",
+        "ingredients": [
+          {
+            "item": "rivercraft:perch"
+          },
+          {
+            "item": "minecraft:carrot"
+          },
+          {
+            "item": "minecraft:kelp"
+          }
+        ],
+        "result": {
+          "item": "rivercraft:river_chowder"
+        },
+        "container": {
+          "item": "minecraft:bowl"
+        },
+        "experience": 0.6,
+        "cookingtime": 200,
+        "recipe_book_tab": "meals"
+      }
+    }
+  ]
+}

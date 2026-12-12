@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  G",
+    " BG",
+    "S  "
+  ],
+  "key": {
+    "G": {
+      "item": "rivercraft:guide_ring"
+    },
+    "B": {
+      "item": "rivercraft:rod_blank"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "item": "rivercraft:rod_float",
+    "count": 1
+  }
+}

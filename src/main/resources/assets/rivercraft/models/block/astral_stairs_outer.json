@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "side": "rivercraft:block/astral_planks",
+    "top": "rivercraft:block/astral_planks",
+    "bottom": "rivercraft:block/astral_planks"
+  }
+}

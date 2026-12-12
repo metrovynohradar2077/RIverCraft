@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  G",
+    " BG",
+    "NI "
+  ],
+  "key": {
+    "G": {
+      "item": "rivercraft:guide_ring"
+    },
+    "B": {
+      "item": "rivercraft:rod_blank"
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "I": {
+      "item": "minecraft:blaze_rod"
+    }
+  },
+  "result": {
+    "item": "rivercraft:rod_infernal",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "rivercraft:tide_port",
+      "weight": 1
+    },
+    {
+      "structure": "rivercraft:watch_lighthouse",
+      "weight": 1
+    },
+    {
+      "structure": "rivercraft:nereida_wreck",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 720126,
+    "spacing": 17,
+    "separation": 7
+  }
+}

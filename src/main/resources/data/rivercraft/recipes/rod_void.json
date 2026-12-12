@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  G",
+    " BG",
+    "CE "
+  ],
+  "key": {
+    "G": {
+      "item": "rivercraft:guide_ring"
+    },
+    "B": {
+      "item": "rivercraft:rod_blank"
+    },
+    "C": {
+      "item": "minecraft:popped_chorus_fruit"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    }
+  },
+  "result": {
+    "item": "rivercraft:rod_void",
+    "count": 1
+  }
+}

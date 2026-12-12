@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "rivercraft:tideworn_slate"
+    }
+  },
+  "result": {
+    "item": "rivercraft:tideworn_slate_slab",
+    "count": 6
+  },
+  "show_notification": true
+}

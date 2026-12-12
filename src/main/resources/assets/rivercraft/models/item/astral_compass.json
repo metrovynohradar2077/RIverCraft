@@ -1,0 +1,104 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "rivercraft:item/astral_compass_0"
+  },
+  "overrides": [
+    {
+      "model": "rivercraft:item/astral_compass_1",
+      "predicate": {
+        "angle": 0.03125
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_2",
+      "predicate": {
+        "angle": 0.09375
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_3",
+      "predicate": {
+        "angle": 0.15625
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_4",
+      "predicate": {
+        "angle": 0.21875
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_5",
+      "predicate": {
+        "angle": 0.28125
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_6",
+      "predicate": {
+        "angle": 0.34375
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_7",
+      "predicate": {
+        "angle": 0.40625
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_8",
+      "predicate": {
+        "angle": 0.46875
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_9",
+      "predicate": {
+        "angle": 0.53125
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_10",
+      "predicate": {
+        "angle": 0.59375
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_11",
+      "predicate": {
+        "angle": 0.65625
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_12",
+      "predicate": {
+        "angle": 0.71875
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_13",
+      "predicate": {
+        "angle": 0.78125
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_14",
+      "predicate": {
+        "angle": 0.84375
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_15",
+      "predicate": {
+        "angle": 0.90625
+      }
+    },
+    {
+      "model": "rivercraft:item/astral_compass_0",
+      "predicate": {
+        "angle": 0.96875
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "side": "rivercraft:block/tideworn_slate",
+    "top": "rivercraft:block/tideworn_slate",
+    "bottom": "rivercraft:block/tideworn_slate"
+  }
+}

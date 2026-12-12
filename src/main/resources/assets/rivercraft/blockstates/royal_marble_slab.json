@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rivercraft:block/royal_marble_slab"
+    },
+    "type=top": {
+      "model": "rivercraft:block/royal_marble_slab_top"
+    },
+    "type=double": {
+      "model": "rivercraft:block/royal_marble"
+    }
+  }
+}

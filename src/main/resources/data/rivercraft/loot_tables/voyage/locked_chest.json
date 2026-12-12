@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chest",
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{BlockEntityTag:{id:\"minecraft:chest\",Lock:\"Nereida\",LootTable:\"rivercraft:voyage/cargo\"}}"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "rivercraft.voyage.chest"
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "lore": [
+                {
+                  "translate": "rivercraft.voyage.chest_desc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

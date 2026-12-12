@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rivercraft:block/tideworn_slate_slab"
+    },
+    "type=top": {
+      "model": "rivercraft:block/tideworn_slate_slab_top"
+    },
+    "type=double": {
+      "model": "rivercraft:block/tideworn_slate"
+    }
+  }
+}

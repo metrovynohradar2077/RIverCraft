@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rivercraft:trophy_water"
+    },
+    {
+      "item": "rivercraft:trophy_lava"
+    },
+    {
+      "item": "rivercraft:trophy_void"
+    }
+  ],
+  "result": {
+    "item": "rivercraft:ocean_heart"
+  }
+}

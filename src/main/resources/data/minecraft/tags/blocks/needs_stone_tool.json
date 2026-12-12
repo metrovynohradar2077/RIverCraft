@@ -1,0 +1,8 @@
+{
+  "values": [
+    "rivercraft:abyssal_ore",
+    "rivercraft:ocean_crystal_ore",
+    "rivercraft:oceanite_ore"
+  ],
+  "replace": false
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  G",
+    " BG",
+    "IC "
+  ],
+  "key": {
+    "G": {
+      "item": "rivercraft:guide_ring"
+    },
+    "B": {
+      "item": "rivercraft:rod_blank"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "result": {
+    "item": "rivercraft:rod_feeder",
+    "count": 1
+  }
+}

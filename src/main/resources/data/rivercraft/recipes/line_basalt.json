@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "SLS",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "minecraft:string"
+    },
+    "B": {
+      "item": "minecraft:basalt"
+    },
+    "L": {
+      "item": "minecraft:magma_cream"
+    }
+  },
+  "result": {
+    "item": "rivercraft:line_basalt",
+    "count": 1
+  }
+}

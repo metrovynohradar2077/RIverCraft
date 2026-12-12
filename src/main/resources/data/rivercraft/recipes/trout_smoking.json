@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "rivercraft:trout"
+  },
+  "result": "rivercraft:cooked_fillet",
+  "experience": 0.35,
+  "cookingtime": 100
+}

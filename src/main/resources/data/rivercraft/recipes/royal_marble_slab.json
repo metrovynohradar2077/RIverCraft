@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "rivercraft:royal_marble"
+    }
+  },
+  "result": {
+    "item": "rivercraft:royal_marble_slab",
+    "count": 6
+  },
+  "show_notification": true
+}

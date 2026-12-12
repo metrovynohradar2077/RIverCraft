@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  G",
+    " BG",
+    "AR "
+  ],
+  "key": {
+    "G": {
+      "item": "rivercraft:guide_ring"
+    },
+    "B": {
+      "item": "rivercraft:rod_blank"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "rivercraft:rod_spinning",
+    "count": 1
+  }
+}

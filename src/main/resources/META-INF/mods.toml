@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="rivercraft"
+version="7.4.13"
+displayName="RiverCraft: Ocean Progression"
+description='''Modular fishing tackle, groundbait, weighted catches, fishing minigame and cooking.'''
+[[dependencies.rivercraft]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.rivercraft]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

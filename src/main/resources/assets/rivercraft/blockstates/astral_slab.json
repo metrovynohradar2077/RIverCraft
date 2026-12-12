@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rivercraft:block/astral_slab"
+    },
+    "type=top": {
+      "model": "rivercraft:block/astral_slab_top"
+    },
+    "type=double": {
+      "model": "rivercraft:block/astral_planks"
+    }
+  }
+}
